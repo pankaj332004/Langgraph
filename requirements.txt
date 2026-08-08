@@ -1,0 +1,16 @@
+langgraph
+langchain
+langchain-groq
+python-dotenv
+
+langchain-community
+langchain-text-splitters
+langchain-huggingface
+sentence-transformers
+faiss-cpu
+pypdf
+
+streamlit
+langchain_tavily
+langchain_openai
+langchain_google_genai
